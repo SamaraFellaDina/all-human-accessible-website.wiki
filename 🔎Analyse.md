@@ -12,9 +12,9 @@ Hier kan je de verschillende kleurencombinaties zien van de website, dit zijn ov
 
 <img width="300" alt="CCA screenshot 1" src="https://i.imgur.com/05KbeLQ.png">
 <img width="300" alt="CCA screenshot 2" src="https://i.imgur.com/R3a49mX.png">
-<img width="300" alt="CCA screenshot 3" src="https://i.imgur.com/05KbeLQ.png">
-<img width="300" alt="CCA screenshot 4" src="https://i.imgur.com/05KbeLQ.png">
-<img width="300" alt="CCA screenshot 5" src="https://i.imgur.com/05KbeLQ.png">
+<img width="300" alt="CCA screenshot 3" src="https://i.imgur.com/I28dm6S.png">
+<img width="300" alt="CCA screenshot 4" src="https://i.imgur.com/bdjuvaE.png">
+<img width="300" alt="CCA screenshot 5" src="https://i.imgur.com/EhkHS5g.png">
 
 
 
