@@ -11,7 +11,7 @@ Door middel van [Colour Contrast Analyser (CCA)](https://www.tpgi.com/color-cont
 Hier kan je de verschillende kleurencombinaties zien van de website, dit zijn overgens ook de huisstijl kleuren die [Funda](www.funda.nl) gebruikt voor hun eigen pagina's
 
 <img width="300" alt="CCA screenshot 1" src="https://i.imgur.com/05KbeLQ.png">
-<img width="300" alt="CCA screenshot 2" src="https://i.imgur.com/05KbeLQ.png">
+<img width="300" alt="CCA screenshot 2" src="https://i.imgur.com/R3a49mX.png">
 <img width="300" alt="CCA screenshot 3" src="https://i.imgur.com/05KbeLQ.png">
 <img width="300" alt="CCA screenshot 4" src="https://i.imgur.com/05KbeLQ.png">
 <img width="300" alt="CCA screenshot 5" src="https://i.imgur.com/05KbeLQ.png">
