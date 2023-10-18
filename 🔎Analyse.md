@@ -42,7 +42,7 @@ Echter hebben we in de vorige sprint niet verder gekeken naar de primaire kleure
 <img width="400" alt="CCA screenshot 5" src="https://i.imgur.com/95ND3vV.png">
 
 ## Wat valt je op aan het contrast van de vorige sprint?
-In de vorige sprint zijn er een aantal objecten met een goed contrast, maar er zijn ook genoeg die dit niet goed behouden, daarom is het goed om deze sprint te kijken naar een juist 
+In de vorige sprint zijn er een aantal objecten met een goed contrast, maar er zijn ook genoeg die dit niet goed behouden, daarom is het goed om deze sprint te kijken naar een juist contrast en daarnaast de secundaire kleuren mee te nemen. 
 
 # Bronnen
 https://www.tpgi.com/color-contrast-checker/
