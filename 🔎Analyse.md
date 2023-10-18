@@ -1,7 +1,11 @@
 In deze sprint word er meer gesproken over accessibility. Wat hou dat eigenlijk in? In deze sprint word er meer verdiept in de toegankelijkheid. Mensen gebruiken het internet op andere manieren. Mensen die blind of slechtziend zijn hebben moeite met lezen, hoe ga je hiermee om wanneer je een website opbouwd? In deze analyse word er onder andere gekeken naar feedback die in de vorige [sprint](https://github.com/SamaraFellaDina/the-client-website/wiki) is besproken. En wat voor feedback hebben de andere groepen gekregen? Kan ik daar ook rekening mee houden? 
 
 
+# Wat was de feedback van de vorige sprint?
 
+## Feedback van andere groepen
+
+## Waar ga je rekening mee houden?
 
 # Accessibility van de vorige sprint
 In de vorige sprint hebben wij een ontwerp gemaakt en aan Funda gepresenteerd. Alleen is deze wel goed toegankelijk? Laten we het anders even uittesten.
