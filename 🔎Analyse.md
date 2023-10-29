@@ -17,6 +17,17 @@ Op 12 oktober 2023 hebben we onze sprint review gehouden bij het Funda hoofdkant
 Dit zijn de belangrijkste punten die tijdens de sprint review naar voren kwamen en die we zullen overwegen voor verdere ontwikkeling en verbetering van de website.
 
 ## Feedback van andere groepen
+* Comments publiek of prive?
+* Toegevoegde comments, hoe komt dat eruit te zien?
+* Hoeveel lijsten max toevoegen?
+* Design uniek, erg mooi!!
+* Alle bewaarde huizen witruimte naar kijken
+* Lijstblokken grootte naar kijken, is misschien te groot
+* Fontgrootte minimaal 16px
+* [Oplossing feedback](https://github.com/Hadil24A/the-client-website/wiki/6.-Review-Opdrachtgever#oplossing-feedback)
+* De fontgrootte gaan we vergroten en de witruimte gaan we gelijk maken. Verder gaan we "fake" comments neerzetten om te laten zien hoe dat er uit gaat zien. Verder gaan we meerdere opties bekijken voor de vormgeving van de lijstblokken design;
+* Comments zijn openbaar voor de mensen waarmee de lijst is gedeeld;
+* De maximaal aantal lijsten zijn 6 lijsten per gebruiker
 
 ## Waar ga je rekening mee houden?
 
