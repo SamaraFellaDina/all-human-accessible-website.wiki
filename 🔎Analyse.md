@@ -76,9 +76,3 @@ https://www.a11yproject.com/checklist/#color-contrast
 ## Wat valt je op aan het contrast van de vorige sprint?
 In de vorige sprint zijn er een aantal objecten met een goed contrast, maar er zijn ook genoeg die dit niet goed behouden, daarom is het goed om deze sprint te kijken naar een juist contrast en daarnaast de secundaire kleuren mee te nemen. 
 
-# Bronnen
-https://www.tpgi.com/color-contrast-checker/
-https://github.com/SamaraFellaDina/the-client-website
-https://samarafelladina.github.io/the-client-website/
-https://brand.funda.nl/d/d9gw4zTPqYFU/brand-guide#/basics-1/kleur
-www.funda.nl
