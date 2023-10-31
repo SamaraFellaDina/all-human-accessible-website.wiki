@@ -17,27 +17,33 @@ Op 12 oktober 2023 hebben we onze sprint review gehouden bij het Funda hoofdkant
 Dit zijn de belangrijkste punten die tijdens de sprint review naar voren kwamen en die we zullen overwegen voor verdere ontwikkeling en verbetering van de website.
 
 ## Issues
+## Aanpak code review
 Voor deze code review heb ik me uitsluitend gericht op de code en niet op de functionerende applicatie. Hierbij heb ik geen rekening gehouden met de specifieke user stories die in de briefing zijn vastgesteld. Het is belangrijk op te merken dat er mogelijk aspecten zoals toegankelijkheid (accessibility) zijn die momenteel niet de hoogste prioriteit hebben, maar die ik wel in deze review heb opgenomen. Het is aan jullie om de verschillende onderdelen te prioriteren, zodat eventuele feedback geen obstakel vormt voor het behalen van jullie deadlines. Voel je vrij om feedback die niet relevant is voor jullie situatie niet over te nemen.
 
-HTML
-Het lijkt erop dat <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200"> niet wordt toegepast, aangezien jullie de huisstijl-font ProximaNova gebruiken. Als deze niet wordt gebruikt, verwijder dan deze onnodige code.
-Zorg ervoor dat het alt attribuut van afbeeldingen relevante waarden bevat. funda_4 lijkt niet relevant. Voor het logo hebben jullie al een passend alt attribuut gebruikt: logo funda. Het alt attribuut biedt alternatieve tekst die wordt weergegeven wanneer de afbeelding van het <img> element niet wordt geladen. [Bron](https://developer.mozilla.org/en-US/docs/Web/API/HTMLImageElement/alt)
-Ik zie verschillende benaderingen voor het benoemen van class namen, zoals sec1, sidebarexit, ht2, en house-text. Overweeg om een CSS-conventie te kiezen, zoals BEM, om consistente en begrijpelijke classnamen toe te passen. BEM is een voorbeeld, maar op hun website worden ook andere methodologien toegelicht. [Bron](https://getbem.com/introduction/)
-Het HTML-element <hr> is verouderd en zou niet moeten worden gebruikt in nieuwe websites. [Bron](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/hr)
-Overweeg daadwerkelijke funda-links te gebruiken voor andere pagina's in plaats van # als de waarde van het href attribuut, zodat de applicatie een echtere gebruikerservaring biedt.
-CSS
-Overweeg bij een :hover state, zoals bij de like-knop, ook :focus te implementeren. Dit is vooral belangrijk voor toegankelijkheid en hoewel dit wellicht in toekomstige lessen wordt behandeld, is het goed om je er nu al bewust van te zijn.
-Wees voorzichtig met het gebruik van 100vw en overweeg alternatieve oplossingen. Gebruik bijvoorbeeld width: 100%; indien nodig. In veel gevallen wordt dit automatisch afgehandeld bij gebruik van flexbox of andere opmaakmethoden.
-Verwijder ongebruikte selectors, zoals bijvoorbeeld #add.
-Er is nog steeds herhaalde code aanwezig. Overweeg welke elementen dezelfde CSS-properties kunnen delen en maak daarvoor een gemeenschappelijke class. Specifieke wijzigingen (zoals in het voorbeeld van hover hieronder) kunnen dan met een extra class of een andere selector/state worden overschreven.
-Je kunt de grid-implementatie vereenvoudigen door repeat te gebruiken:
+### HTML
+- Het lijkt erop dat `<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200">` niet wordt toegepast, aangezien jullie de huisstijl-font `ProximaNova` gebruiken. Als deze niet wordt gebruikt, verwijder dan deze onnodige code.
+- Zorg ervoor dat het `alt` attribuut van afbeeldingen relevante waarden bevat. `funda_4` lijkt niet relevant. Voor het logo hebben jullie al een passend `alt` attribuut gebruikt: `logo funda`. Het `alt` attribuut biedt alternatieve tekst die wordt weergegeven wanneer de afbeelding van het `<img>` element niet wordt geladen. [Bron](https://developer.mozilla.org/en-US/docs/Web/API/HTMLImageElement/alt)
+- Ik zie verschillende benaderingen voor het benoemen van class namen, zoals `sec1`, `sidebarexit`, `ht2`, en `house-text`. Overweeg om een CSS-conventie te kiezen, zoals BEM, om consistente en begrijpelijke classnamen toe te passen. BEM is een voorbeeld, maar op hun website worden ook andere methodologien toegelicht. [Bron](https://getbem.com/introduction/)
+- Het HTML-element `<hr>` is verouderd en zou niet moeten worden gebruikt in nieuwe websites. [Bron](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/hr)
+- Overweeg daadwerkelijke funda-links te gebruiken voor andere pagina's in plaats van `#` als de waarde van het `href` attribuut, zodat de applicatie een echtere gebruikerservaring biedt.
 
+### CSS
+- Overweeg bij een `:hover` state, zoals bij de `like`-knop, ook `:focus` te implementeren. Dit is vooral belangrijk voor toegankelijkheid en hoewel dit wellicht in toekomstige lessen wordt behandeld, is het goed om je er nu al bewust van te zijn.
+- Wees voorzichtig met het gebruik van `100vw` en overweeg alternatieve oplossingen. Gebruik bijvoorbeeld `width: 100%;` indien nodig. In veel gevallen wordt dit automatisch afgehandeld bij gebruik van flexbox of andere opmaakmethoden.
+- Verwijder ongebruikte selectors, zoals bijvoorbeeld `#add`.
+- Er is nog steeds herhaalde code aanwezig. Overweeg welke elementen dezelfde CSS-properties kunnen delen en maak daarvoor een gemeenschappelijke class. Specifieke wijzigingen (zoals in het voorbeeld van `hover` hieronder) kunnen dan met een extra class of een andere selector/state worden overschreven.
+
+Je kunt de grid-implementatie vereenvoudigen door `repeat` te gebruiken:
+```css
 body {
   grid-template-columns: repeat(5, 1fr);
   grid-template-rows: repeat(8, 1fr);
 }
+```
+
 Denk erover om herhaalde code te vereenvoudigen. Dit zou de leesbaarheid en efficiëntie van je CSS kunnen verbeteren. Het is waarschijnlijk niet nodig om alle properties voor like:hover op te nemen:
 
+```css
 .like {
   position: relative;
   justify-self: right;
@@ -54,28 +60,33 @@ Denk erover om herhaalde code te vereenvoudigen. Dit zou de leesbaarheid en effi
 .like:hover, .like:focus {
   background-color: red;
 }
-JavaScript
-In een complexere app wil je ook de event listeners weer weggooien met removeEventListener i.v.m. memory management / performance.
+```
 
-Overweeg classList te gebruiken voor het togglen van de popup, zodat je geen dependency hebt op de CSS
+## JavaScript
+In een complexere app wil je ook de event listeners weer weggooien met `removeEventListener` i.v.m. memory management / performance.
 
+Overweeg `classList` te gebruiken voor het togglen van de popup, zodat je geen dependency hebt op de CSS
+```js
 popup.classList.add("active");
-Vereenvoudig de JavaScript door minder te herhalen. Bijvoorbeeld:
+```
 
+Vereenvoudig de JavaScript door minder te herhalen. Bijvoorbeeld:
+```js
 const likeButtons = document.querySelectorAll(".like");
 likeButtons.forEach((button) => {
   button.addEventListener("mouseover", showPopup);
   button.addEventListener("click", showPopup);
   button.addEventListener("mouseout", closePopup);
 });
-Assets
-Zorg voor consistente naamgeving in de folder structuur. Gebruik voor het gemak lowercase Fonts -> fonts
-Overweeg de Logo's folder te hernoemen naar images en verplaats de andere afbeeldingen in deze directory, zodat alle afbeeldingen op 1 logische plek worden opgeslagen
-Voorkom onnodig dubbele directories. Een voorbeeld is de Fonts directory die ook weer in /funda/fonts zit. Dit geldt voor alle directories, maar ook eventueel dubbele bestanden
-Verwijder bestanden die niet worden gebruikt in de icons folder om ruimte te besparen in het project
-Gebruik betere naamgeving voor de bestanden die worden gebruikt 01-funda-Orange.svg -> funda_logo.svg
-Voorkom namen met spaties, gebruik bijvoorbeeld de snake_case conventie om problemen te voorkomen brabant huis.jpg -> assets/brabant_huis.jpg
+```
 
+### Assets
+- Zorg voor consistente naamgeving in de folder structuur. Gebruik voor het gemak lowercase `Fonts` -> `fonts`
+- Overweeg de `Logo's` folder te hernoemen naar `images` en verplaats de andere afbeeldingen in deze directory, zodat alle afbeeldingen op 1 logische plek worden opgeslagen
+- Voorkom onnodig dubbele directories. Een voorbeeld is de `Fonts` directory die ook weer in `/funda/fonts` zit. Dit geldt voor alle directories, maar ook eventueel dubbele bestanden
+- Verwijder bestanden die niet worden gebruikt in de `icons` folder om ruimte te besparen in het project
+- Gebruik betere naamgeving voor de bestanden die worden gebruikt `01-funda-Orange.svg` -> `funda_logo.svg`
+- Voorkom namen met spaties, gebruik bijvoorbeeld de snake_case conventie om problemen te voorkomen `brabant huis.jpg` -> `assets/brabant_huis.jpg`
 ## Feedback van andere groepen
 * Comments publiek of prive?
 * Toegevoegde comments, hoe komt dat eruit te zien?
