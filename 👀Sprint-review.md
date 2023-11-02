@@ -7,12 +7,13 @@ We hebben het gehad over het proces wat we deze periode zijn doorgaan. We hadden
 Het HTML-element `<hr>` is verouderd en zou niet moeten worden gebruikt in nieuwe websites. [Bron](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/hr)
   * Ik was benieuwd wat een toepasselijke oplossing is voor deze issue, aangezien ik voor dit element mijn eigen research heb gedaan wou ik graag zien wat een betere manier is om deze uiting toe te passen. Er was namelijk bij deze issue een link gestuurd die meer vertelde over het element, maar niet over een modernere toepassing. Ik kreeg van Lars antwoord dat je beter een `<div>` element kan gebruiken en de onderkant en border te geven met daarbij een padding zodat het element niet in aanraking komt met andere content. 
 
-
-
+Verder hebben we het ook gehad over de accesibility van de huidige site van Funda. Ook in dit [onderzoek](https://github.com/SamaraFellaDina/all-human-accessible-website/wiki/%F0%9F%94%8EAnalyse#accessibility-van-de-vorige-sprint) kan je zien dat de primaire kleuren vaak elkaar niet goed ondersteunen als het gaat over contrast. Daarmee hebben we meegegeven dat we de volgende sprint ook meer willen uitproberen met de secundaire kleuren van Funda, aangezien we die de vorige sprints over het hoofd hebben gezien. Ook hebben we de vraag gesteld:"_Mogen we ook compleet ander kleuren gebruiken als nu, zodat we het contrast beter on point hebben en het redesign beter kunnen vormgeven wat betreft accesebility?_" Van de opdrachtgevers mogen wij zeker gaan testen met verschillende kleuren. 
 
 # Wat gaan we de aankomende periode doen
 
-# Hoe vond je de sprint review gaan?
+# Wat voor feedback heb ik ontvangen?
+het is niet erg dat we deze sprint niks hebben laten zien, maar volgende keer zien de opdrachtgevers graag een nieuwe verbeterd ontwerp
+
 
 # Wat voor feedback kregen andere groepen?
 
