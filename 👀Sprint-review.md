@@ -29,6 +29,10 @@ De volgende periode willen wij graag de code opnieuw bouwen en kijken naar de an
 * De website meer accesbility features geven. Zoals ik eerder al benoemde is dat experimeteren met kleur. Maar ook kijken naar alt teksten en kijken naar dingen als een handmatige test doen die eerder is behandeld in een van de [deeltaken](https://github.com/SamaraFellaDina/all-human-wcag-audit/wiki/%F0%9F%91%8CHandmatige-test) van deze sprint. 
 * Wij willen verder voor ons groepje een betere aanpak maken dingen als regels, taakverdeling en meer. Dit is een onderdeel waarbij wij als groep eens goed de knoop moeten doorhakken, zodat we samen als groep een goed doorlopend proces kunnen beleven
 
+### Waarom is dit allemaal van toepassing?
+
+Naast dat Funda graag zoekt naar een nieuw redesign die de user stories meeneemt. Is het natuurlijk belangrijk dat we ons meer verdiepen in de eindgebruiken. Is de vorige sprint werd al aangegeven dat aardig wat user stories naar voren kwamen, maar nog lang niet allemaal. Met deze punten kunnen wij een optimale werkervaring creeeren waarbij we meerdere doelen bereiken. Zo vertel ik ook over onze samenwerking, dit is ter sprake omdat het anders ten koste gaat van het ontwerp van de site. Daarnaast willen we ons meer verdiepen in de eindgebruiker door ook naar de accesibility te kijken om iedereen te betrekken. Maar natuurlijk is het meest belangrijk dat we ons gaan verdiepen in de userstories. Met als belangrijkste prioriteit dat we ons focussen op de user story waarbij een collaboratief en synchroon design is waar verschillende gebruikers een rating kunnen geven aan een woning. 
+
 # Wat voor feedback kregen andere groepen?
 
 * Mobile version first alles maken;
