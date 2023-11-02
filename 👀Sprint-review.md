@@ -9,11 +9,23 @@ Het HTML-element `<hr>` is verouderd en zou niet moeten worden gebruikt in nieuw
 
 Verder hebben we het ook gehad over de accesibility van de huidige site van Funda. Ook in dit [onderzoek](https://github.com/SamaraFellaDina/all-human-accessible-website/wiki/%F0%9F%94%8EAnalyse#accessibility-van-de-vorige-sprint) kan je zien dat de primaire kleuren vaak elkaar niet goed ondersteunen als het gaat over contrast. Daarmee hebben we meegegeven dat we de volgende sprint ook meer willen uitproberen met de secundaire kleuren van Funda, aangezien we die de vorige sprints over het hoofd hebben gezien. Ook hebben we de vraag gesteld:"_Mogen we ook compleet ander kleuren gebruiken als nu, zodat we het contrast beter on point hebben en het redesign beter kunnen vormgeven wat betreft accesebility?_" Van de opdrachtgevers mogen wij zeker gaan testen met verschillende kleuren. 
 
-# Wat gaan we de aankomende periode doen
-
-# Wat voor feedback heb ik ontvangen?
+## wat waren de feedback punten?
 het is niet erg dat we deze sprint niks hebben laten zien, maar volgende keer zien de opdrachtgevers graag een nieuwe verbeterd ontwerp
 
+* Belangrijke focus op toegankelijkheid.
+* Verwerken van issues van de laatste keer en deze implementeren in nieuwe aangepaste code.
+* Vrijheid om huisstijlkleuren te wijzigen.
+* Volgende keer visueel werk aanleveren.
+
+
+# Wat gaan we de aankomende periode doen
+De volgende periode willen wij graag de code opnieuw bouwen en kijken naar de andere feedback van vorige sprint. Zo word er tot nu toe veel feedback gegeven over de manier hoe assets, logo's en meer beter kan worden georganiseerd. Zo geldt het ook voor de code die we tot nu hebben gebruikt. Zo had ik eerder als voorbeeld gegeven dat dingen als `<hr>` elementen gebruiken niet erg handig zijn bij het bouwen van de website. 
+
+## Wat willen we volgende periode dus allemaal doen?
+* Een goed redesign maken waarbij het collaboratieve design goed in terugkomt, dat betekent dus ook dat de pagina waarbij alle woningen worden ontwikkeld ook verder gerealiseerd gaat worden tot hoeverre we komen
+* Experimenteren met kleuren
+* De code en de assets op een nette manier organiseren, dat houd ook in dat naamgeving op een toepasselijke manier moet worden gedaan
+* De website meer accesbility features geven. Zoals ik eerder al benoemde is dat experimeteren met kleur. Maar ook kijken naar alt teksten en kijken naar dingen als een handmatige test doen die eerder is behandeld in een van de [deeltaken](https://github.com/SamaraFellaDina/all-human-wcag-audit/wiki/%F0%9F%91%8CHandmatige-test) van deze sprint. 
 
 # Wat voor feedback kregen andere groepen?
 
