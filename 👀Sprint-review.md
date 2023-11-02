@@ -16,6 +16,7 @@ het is niet erg dat we deze sprint niks hebben laten zien, maar volgende keer zi
 * Verwerken van issues van de laatste keer en deze implementeren in nieuwe aangepaste code.
 * Vrijheid om huisstijlkleuren te wijzigen.
 * Volgende keer visueel werk aanleveren.
+* Ga experimenteren met verschillende tools die verschillende vaardigheden van je website werken. Zo kom je erachter of bepaalde functies daadwerkelijk functioneel zijn.
 
 
 # Wat gaan we de aankomende periode doen
@@ -26,6 +27,7 @@ De volgende periode willen wij graag de code opnieuw bouwen en kijken naar de an
 * Experimenteren met kleuren
 * De code en de assets op een nette manier organiseren, dat houd ook in dat naamgeving op een toepasselijke manier moet worden gedaan
 * De website meer accesbility features geven. Zoals ik eerder al benoemde is dat experimeteren met kleur. Maar ook kijken naar alt teksten en kijken naar dingen als een handmatige test doen die eerder is behandeld in een van de [deeltaken](https://github.com/SamaraFellaDina/all-human-wcag-audit/wiki/%F0%9F%91%8CHandmatige-test) van deze sprint. 
+* Wij willen verder voor ons groepje een betere aanpak maken dingen als regels, taakverdeling en meer. Dit is een onderdeel waarbij wij als groep eens goed de knoop moeten doorhakken, zodat we samen als groep een goed doorlopend proces kunnen beleven
 
 # Wat voor feedback kregen andere groepen?
 
