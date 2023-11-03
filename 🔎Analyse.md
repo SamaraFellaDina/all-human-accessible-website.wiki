@@ -62,7 +62,7 @@ Denk erover om herhaalde code te vereenvoudigen. Dit zou de leesbaarheid en effi
 }
 ```
 
-## JavaScript
+### JavaScript
 In een complexere app wil je ook de event listeners weer weggooien met `removeEventListener` i.v.m. memory management / performance.
 
 Overweeg `classList` te gebruiken voor het togglen van de popup, zodat je geen dependency hebt op de CSS
@@ -102,7 +102,7 @@ likeButtons.forEach((button) => {
 
 ## Waar ga je rekening mee houden?
 
-# Accessibility van de vorige sprint
+# Accessibility
 In de vorige sprint hebben wij een ontwerp gemaakt en aan Funda gepresenteerd. Alleen is deze wel goed toegankelijk? Laten we het anders even uittesten.
 
 ## Kleur contrast testen
@@ -139,6 +139,12 @@ Funda heeft natuurlijk zelf [huisstijlkleuren](https://brand.funda.nl/d/d9gw4zTP
 Echter hebben we in de vorige sprint niet verder gekeken naar de primaire kleuren, daarom is het misschien ook een goed idee om naar de secundaire kleuren te kijken van Funda, hoe maken zij daar gebuik van?
 
 <img width="400" alt="CCA screenshot 5" src="https://i.imgur.com/95ND3vV.png">
+
+## The lighthouse test
+
+<img width="400" alt="CCA screenshot 5" src="https://i.imgur.com/EQey5Lo.png">
+
+## Handmatige test 
 
 ## The A11y project
 https://www.a11yproject.com/checklist/#color-contrast
