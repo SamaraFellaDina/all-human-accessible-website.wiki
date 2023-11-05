@@ -130,12 +130,12 @@ Door de [Colour Contrast Analyser (CCA)](https://www.tpgi.com/color-contrast-che
 
 > In dit voorbeeld is alles onvoldoende, waardoor je dus moet kijken naar wanneer de ratio goed is om wel aan deze eisen te voldoen.
 
-### huisstijlkleuren
+### Huisstijlkleuren
 Funda heeft natuurlijk zelf [huisstijlkleuren](https://brand.funda.nl/d/d9gw4zTPqYFU/brand-guide#/basics-1/kleur) aangeleverd, alleen zijn deze in de test die ik net heb gedaan niet goed. De combinaties die ik heb gemaakt met de elementen zijn niet goed. 
 
 <img width="400" alt="CCA screenshot 5" src="https://i.imgur.com/JrBwAIQ.png">
 
-#### secundaire kleuren
+#### Secundaire kleuren
 Echter hebben we in de vorige sprint niet verder gekeken naar de primaire kleuren, daarom is het misschien ook een goed idee om naar de secundaire kleuren te kijken van Funda, hoe maken zij daar gebuik van?
 
 <img width="400" alt="CCA screenshot 5" src="https://i.imgur.com/95ND3vV.png">
