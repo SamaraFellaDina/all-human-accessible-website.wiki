@@ -1,6 +1,6 @@
 Ik heb samen met de opdrachtgevers van Funda een afspraak weten te maken waarbij we deze sprint gingen bespreken. Waar we uiteindelijk via Teams contact met elkaar kregen. Samen met een aantal andere klasgenoten hebben we fysiek gepresenteerd wat onze processen zijn en hebben we samen met de opdrachtgevers van Funda allerlei dingen besproken. 
 
-# wat hebben we besproken?
+# Wat hebben we besproken?
 We hebben het gehad over het proces wat we deze periode zijn doorgaan. We hadden tijdens deze review niet veel om te laten zien, maar we hebben wel besproken welke plannen we hebben voor de volgende sprint review, namelijk harder hameren op de accessibility. Ook hebben we deze sprint erg veel aan de issues gewerkt van onze huidige website, daar waren ook vragen bij ontstaan zoals een issue die ons is gegeven waar ik meer duidelijkheid over wou. 
 
 * De issue
