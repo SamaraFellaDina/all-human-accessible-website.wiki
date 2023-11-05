@@ -9,7 +9,7 @@ Het HTML-element `<hr>` is verouderd en zou niet moeten worden gebruikt in nieuw
 
 Verder hebben we het ook gehad over de accesibility van de huidige site van Funda. Ook in dit [onderzoek](https://github.com/SamaraFellaDina/all-human-accessible-website/wiki/%F0%9F%94%8EAnalyse#accessibility-van-de-vorige-sprint) kan je zien dat de primaire kleuren vaak elkaar niet goed ondersteunen als het gaat over contrast. Daarmee hebben we meegegeven dat we de volgende sprint ook meer willen uitproberen met de secundaire kleuren van Funda, aangezien we die de vorige sprints over het hoofd hebben gezien. Ook hebben we de vraag gesteld:"_Mogen we ook compleet ander kleuren gebruiken als nu, zodat we het contrast beter on point hebben en het redesign beter kunnen vormgeven wat betreft accesebility?_" Van de opdrachtgevers mogen wij zeker gaan testen met verschillende kleuren. 
 
-## wat waren de feedback punten?
+## Wat waren de feedback punten?
 het is niet erg dat we deze sprint niks hebben laten zien, maar volgende keer zien de opdrachtgevers graag een nieuwe verbeterd ontwerp
 
 * Belangrijke focus op toegankelijkheid.
