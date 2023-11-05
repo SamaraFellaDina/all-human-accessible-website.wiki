@@ -12,4 +12,4 @@ Na de vorige [sprint](https://github.com/SamaraFellaDina/the-client-website/wiki
 
 ## Navigeer door deze wiki heen. 
 * [🔎Analyse](https://github.com/SamaraFellaDina/all-human-accessible-website/wiki/%F0%9F%94%8EAnalyse)
-* [(https://github.com/SamaraFellaDina/all-human-accessible-website/wiki/%F0%9F%91%80Sprint-review)
+* [👀Sprint review](https://github.com/SamaraFellaDina/all-human-accessible-website/wiki/%F0%9F%91%80Sprint-review)
