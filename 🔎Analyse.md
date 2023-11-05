@@ -1,7 +1,7 @@
-In deze sprint word er meer gesproken over accessibility. Wat hou dat eigenlijk in? In deze sprint word er meer verdiept in de toegankelijkheid. Mensen gebruiken het internet op andere manieren. Mensen die blind of slechtziend zijn hebben moeite met lezen, hoe ga je hiermee om wanneer je een website opbouwd? In deze analyse word er onder andere gekeken naar feedback die in de vorige [sprint](https://github.com/SamaraFellaDina/the-client-website/wiki) is besproken. En wat voor feedback hebben de andere groepen gekregen? Kan ik daar ook rekening mee houden? 
+In deze sprint word er meer gesproken over accessibility. Wat houdt dat eigenlijk in? In deze sprint word er meer verdiept in de toegankelijkheid. Mensen gebruiken het internet op andere manieren. Mensen die blind of slechtziend zijn hebben moeite met lezen, hoe ga je hiermee om wanneer je een website opbouwd? In deze analyse word er onder andere gekeken naar feedback die in de vorige [sprint](https://github.com/SamaraFellaDina/the-client-website/wiki) is besproken. En wat voor feedback hebben de andere groepen gekregen? Kan ik daar ook rekening mee houden? 
 
 
-# Wat was de feedback van de vorige sprint?
+## Wat was de feedback van de vorige sprint?
 Op 12 oktober 2023 hebben we onze sprint review gehouden bij het Funda hoofdkantoor. Tijdens deze review hebben we onze user stories, presentatie en website getoond en waardevolle feedback ontvangen. Enkele belangrijke punten die naar voren kwamen, zijn:
 
 * **Pagina-titel**: Het voorstel is om de pagina de naam "Bewaarde huizen" te geven, wat de meest prominente titel van de website zou moeten zijn, met gebruik van `h1` of `h2`, in plaats van "Mijn Lijsten".
