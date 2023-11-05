@@ -1,6 +1,6 @@
 Ik heb samen met de opdrachtgevers van Funda een afspraak weten te maken waarbij we deze sprint gingen bespreken. Waar we uiteindelijk via Teams contact met elkaar kregen. Samen met een aantal andere klasgenoten hebben we fysiek gepresenteerd wat onze processen zijn en hebben we samen met de opdrachtgevers van Funda allerlei dingen besproken. 
 
-# Wat hebben we besproken?
+## Wat hebben we besproken?
 We hebben het gehad over het proces wat we deze periode zijn doorgaan. We hadden tijdens deze review niet veel om te laten zien, maar we hebben wel besproken welke plannen we hebben voor de volgende sprint review, namelijk harder hameren op de accessibility. Ook hebben we deze sprint erg veel aan de issues gewerkt van onze huidige website, daar waren ook vragen bij ontstaan zoals een issue die ons is gegeven waar ik meer duidelijkheid over wou. 
 
 * De issue
@@ -19,10 +19,10 @@ het is niet erg dat we deze sprint niks hebben laten zien, maar volgende keer zi
 * Ga experimenteren met verschillende tools die verschillende vaardigheden van je website werken. Zo kom je erachter of bepaalde functies daadwerkelijk functioneel zijn.
 
 
-# Wat gaan we de aankomende periode doen
+## Wat gaan we de aankomende periode doen?
 De volgende periode willen wij graag de code opnieuw bouwen en kijken naar de andere feedback van vorige sprint. Zo word er tot nu toe veel feedback gegeven over de manier hoe assets, logo's en meer beter kan worden georganiseerd. Zo geldt het ook voor de code die we tot nu hebben gebruikt. Zo had ik eerder als voorbeeld gegeven dat dingen als `<hr>` elementen gebruiken niet erg handig zijn bij het bouwen van de website. 
 
-## Wat willen we volgende periode dus allemaal doen?
+### Wat willen we volgende periode dus allemaal doen?
 * Een goed redesign maken waarbij het collaboratieve design goed in terugkomt, dat betekent dus ook dat de pagina waarbij alle woningen worden ontwikkeld ook verder gerealiseerd gaat worden tot hoeverre we komen
 * Experimenteren met kleuren
 * De code en de assets op een nette manier organiseren, dat houd ook in dat naamgeving op een toepasselijke manier moet worden gedaan
@@ -33,7 +33,7 @@ De volgende periode willen wij graag de code opnieuw bouwen en kijken naar de an
 
 Naast dat Funda graag zoekt naar een nieuw redesign die de user stories meeneemt. Is het natuurlijk belangrijk dat we ons meer verdiepen in de eindgebruiken. Is de vorige sprint werd al aangegeven dat aardig wat user stories naar voren kwamen, maar nog lang niet allemaal. Met deze punten kunnen wij een optimale werkervaring creeeren waarbij we meerdere doelen bereiken. Zo vertel ik ook over onze samenwerking, dit is ter sprake omdat het anders ten koste gaat van het ontwerp van de site. Daarnaast willen we ons meer verdiepen in de eindgebruiker door ook naar de accesibility te kijken om iedereen te betrekken. Maar natuurlijk is het meest belangrijk dat we ons gaan verdiepen in de userstories. Met als belangrijkste prioriteit dat we ons focussen op de user story waarbij een collaboratief en synchroon design is waar verschillende gebruikers een rating kunnen geven aan een woning. 
 
-# Wat voor feedback kregen andere groepen?
+## Wat voor feedback kregen andere groepen?
 
 * Mobile version first alles maken;
 * Opmerkingsectie lijkt meer op een chatbox inplaats van een opmerkingsectie;
