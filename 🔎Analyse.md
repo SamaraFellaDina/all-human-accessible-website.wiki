@@ -102,10 +102,10 @@ likeButtons.forEach((button) => {
 
 ## Waar ga je rekening mee houden?
 
-# Accessibility
+## Accessibility
 In de vorige sprint hebben wij een ontwerp gemaakt en aan Funda gepresenteerd. Alleen is deze wel goed toegankelijk? Laten we het anders even uittesten.
 
-## Kleur contrast testen
+### Kleur contrast testen
 Door middel van [Colour Contrast Analyser (CCA)](https://www.tpgi.com/color-contrast-checker/) kunnen we kijken of de elementen die we hebben gebruikt ook een goed contrast hebben. [Hier](https://samarafelladina.github.io/the-client-website/) kan je overgens de website zien die de vorige sprint is gemaakt. Laten we eens kijken of het contrast goed is hier.
 
 <img width="auto" alt="screenshot website funda sp2" src="https://i.imgur.com/BeYTDFO.png"><br>
@@ -118,7 +118,7 @@ Hier kan je de verschillende kleurencombinaties zien van de website, dit zijn ov
 <img width="250" alt="CCA screenshot 4" src="https://i.imgur.com/bdjuvaE.png">
 <img width="250" alt="CCA screenshot 5" src="https://i.imgur.com/EhkHS5g.png">
 
-### Wat staat hier eigenlijk? 
+#### Wat staat hier eigenlijk? 
 
 Door de [Colour Contrast Analyser (CCA)](https://www.tpgi.com/color-contrast-checker/) te gebruiken kan je gemakkelijk zien of een kleur een goed contrast heeft. Dat is van belang voor mensen die (kleuren)blind of slechtziend zijn. Daarnaast is een goed contrast belangrijk om belangrijke objecten aan te duiden. In de CCA zie je natuurlijk de kleuren die zijn geselecteerd voor de test, maar daarnaast zie je ook de WCAG resultaten. Hierin word gekeken of het contrast voldoet aan de termen om goed toegankelijk te zijn. Je hebt de minimale eisen (de AA), dat zijn eigenlijk de eisen waar je sowieso aan moet voldoen om goed toegankelijk te zijn. En daarnaast de geavanceerde eisen (de AAA). Deze zijn goed om te doen, maar niet per se verplicht.
 
@@ -140,16 +140,16 @@ Echter hebben we in de vorige sprint niet verder gekeken naar de primaire kleure
 
 <img width="400" alt="CCA screenshot 5" src="https://i.imgur.com/95ND3vV.png">
 
-## The lighthouse test
+### The lighthouse test
 
 <img width="400" alt="CCA screenshot 5" src="https://i.imgur.com/EQey5Lo.png">
 
-## Handmatige test 
+### Handmatige test 
 
-## The A11y project
+### The A11y project
 https://www.a11yproject.com/checklist/#color-contrast
 >HIer moet je wat mee!!!
 
-## Wat valt je op aan het contrast van de vorige sprint?
+### Wat valt je op aan het contrast van de vorige sprint?
 In de vorige sprint zijn er een aantal objecten met een goed contrast, maar er zijn ook genoeg die dit niet goed behouden, daarom is het goed om deze sprint te kijken naar een juist contrast en daarnaast de secundaire kleuren mee te nemen. 
 
